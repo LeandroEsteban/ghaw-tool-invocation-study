@@ -126,6 +126,21 @@
       "sha256": "991d8d965c8ee4a404400e8f7f89ce39b79c036290c790074ce49e8ee4da91da"
     },
     {
+      "bytes": 6585,
+      "path": "docs/data-dictionary.md",
+      "sha256": "cba79059103fadb77054409d26138ae19c8ca6902de332c253605cb1a61a7df4"
+    },
+    {
+      "bytes": 2940,
+      "path": "docs/environment.md",
+      "sha256": "072cbbc175549fd07cf179b28f652ad93f68b238eff6792c60c56d0b2c2ad1ff"
+    },
+    {
+      "bytes": 5458,
+      "path": "docs/methodology.md",
+      "sha256": "4fdef40a4ebc951ef6055c3c2d3d3e30f9f26c6c1ec718aabf38225986fa7eb6"
+    },
+    {
       "bytes": 250,
       "path": "requirements.txt",
       "sha256": "c9f8bf51ffdccd1eac39a76ef869eff8d28eb3b7c3801dafe4b15cb916aeb587"
