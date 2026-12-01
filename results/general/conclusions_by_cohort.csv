@@ -1,0 +1,7 @@
+conclusion,enumerated,attempted,saved,rq1,rq2
+action_required,29,1,0,0,0
+cancelled,1035,3,1,0,0
+failure,1128,123,96,18,10
+skipped,4623,48,0,0,0
+startup_failure,21,0,0,0,0
+success,3464,279,249,123,16

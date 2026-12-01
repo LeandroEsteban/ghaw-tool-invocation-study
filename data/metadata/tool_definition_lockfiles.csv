@@ -1,0 +1,3 @@
+repository,run_id,head_sha,path,interface_name,method,purpose,state,blob_sha,mentions,matched_run_verified_blob,utc_at_query
+dotnet/runtime,41830586628,03ae64b15ed202620cb0f85434a3cd35fd989482,.github/workflows/ci-failure-scan.lock.yml,search_kbe_issues,GET,corroborar identificacion funcional de interfaz local,verified_content_blob,31dd77dba4a6c7d268b6679e41d146a2ebe2aeba,0,False,2026-11-30T19:44:19.320001+00:00
+microsoft/aspire,37579377651,809a672cc49e98037b7fd10b291fb5efd19c1a1a,.github/workflows/milestone-changelog.lock.yml,publish,GET,corroborar identificacion funcional de interfaz local,verified_content_blob,570387868e11743016ea781e66d601de4fbd4ae1,10,False,2026-11-30T19:44:20.238239+00:00

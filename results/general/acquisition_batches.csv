@@ -1,0 +1,9 @@
+source_store,sample_batch,attempted,saved,rq1,rq2
+ampliacion,cobertura_reciente,15,14,12,1
+ampliacion,contraparte_exacta_rq2,1,1,0,1
+ampliacion,contraste_rq2_existente,6,2,0,2
+ampliacion,contraste_rq2_nuevo,6,6,0,6
+ampliacion,sondeo_rq2,22,19,0,5
+etapa3,compatible_supplement,114,88,39,6
+etapa3,primary,198,137,43,0
+etapa3,recent_supplement,92,79,47,5

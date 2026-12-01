@@ -1,0 +1,17 @@
+run_key,repository,workflow_key,conclusion,profile,sample_batch,rq1,rq2,rq2_stratum,invocations,distinct_tools,orderable_pairs,longest_verified_chain,tool_repeat,category_repeat
+asizikov-demos/copilot-user-level-statistics-viewer:269931698:44735938433:1,asizikov-demos/copilot-user-level-statistics-viewer,asizikov-demos/copilot-user-level-statistics-viewer:269931698,success,copilot-session-paired-v1,contraste_rq2_nuevo,False,True,1374152e8157f514,48,5,2,3,1.0,1.0
+dotnet/android:262524252:40698613060:1,dotnet/android,dotnet/android:262524252,success,copilot-session-paired-v1,contraste_rq2_nuevo,False,True,af723d28aec27891,63,10,16,6,0.5625,0.9375
+dotnet/runtime:291943503:41772187069:1,dotnet/runtime,dotnet/runtime:291943503,success,copilot-session-paired-v1,contraste_rq2_existente,False,True,986d1a9501a06332,61,7,5,6,0.4,0.4
+dotnet/runtime:291943503:42754730551:1,dotnet/runtime,dotnet/runtime:291943503,success,copilot-session-paired-v1,contraste_rq2_existente,False,True,646f2b333c5307fb,84,11,54,23,0.6111111111111112,0.7962962962962963
+fideus-labs/ngff-zarr:240793040:41996424675:1,fideus-labs/ngff-zarr,fideus-labs/ngff-zarr:240793040,success,copilot-session-paired-v1,contraste_rq2_nuevo,False,True,441a09a9183267b4,10,1,9,10,1.0,1.0
+githubnext/agentics:235130812:41584023195:1,githubnext/agentics,githubnext/agentics:235130812,success,copilot-session-paired-v1,recent_supplement,True,True,73455252e5cc78d1,3,2,2,3,0.5,0.5
+githubnext/agentics:235130812:42762230002:1,githubnext/agentics,githubnext/agentics:235130812,success,copilot-session-paired-v1,recent_supplement,True,True,73455252e5cc78d1,3,2,2,3,0.5,0.5
+githubnext/agentics:235130812:43372135006:1,githubnext/agentics,githubnext/agentics:235130812,success,copilot-session-paired-v1,recent_supplement,True,True,73455252e5cc78d1,3,2,2,3,0.5,0.5
+githubnext/agentics:235130812:44024218349:1,githubnext/agentics,githubnext/agentics:235130812,success,copilot-session-paired-v1,compatible_supplement,True,True,73455252e5cc78d1,5,2,2,3,1.0,1.0
+githubnext/agentics:235130812:44465271159:1,githubnext/agentics,githubnext/agentics:235130812,success,copilot-session-paired-v1,compatible_supplement,True,True,73455252e5cc78d1,4,2,3,4,0.6666666666666666,0.6666666666666666
+githubnext/agentics:235130812:45118074636:1,githubnext/agentics,githubnext/agentics:235130812,success,copilot-session-paired-v1,compatible_supplement,True,True,73455252e5cc78d1,4,2,3,4,0.6666666666666666,0.6666666666666666
+githubnext/agentics:235130812:45761730719:1,githubnext/agentics,githubnext/agentics:235130812,success,copilot-session-paired-v1,compatible_supplement,True,True,73455252e5cc78d1,3,2,2,3,0.5,0.5
+microsoft/vstest:275332757:39199635262:1,microsoft/vstest,microsoft/vstest:275332757,success,copilot-session-paired-v1,contraparte_exacta_rq2,False,True,60bdf49c973463b5,28,4,15,10,0.6666666666666666,0.6666666666666666
+mono/skiasharp:263803866:43555717202:1,mono/skiasharp,mono/skiasharp:263803866,success,copilot-session-paired-v1,contraste_rq2_nuevo,False,True,3f58d1e3c1d07225,41,9,3,4,0.3333333333333333,0.3333333333333333
+mono/skiasharp:267463872:46035576543:1,mono/skiasharp,mono/skiasharp:267463872,success,copilot-session-paired-v1,contraste_rq2_nuevo,False,True,317e4a70d419a16d,29,6,3,3,0.3333333333333333,0.3333333333333333
+mono/skiasharp:273469636:44875771883:1,mono/skiasharp,mono/skiasharp:273469636,success,copilot-session-paired-v1,contraste_rq2_nuevo,False,True,cba8d6621e30139f,150,10,26,6,0.3076923076923077,0.34615384615384615

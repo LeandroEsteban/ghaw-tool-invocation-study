@@ -6,6 +6,11 @@
       "sha256": "8b9c3028d6467ff3be7c793141927841d70f47f52d0590677438f488ca154992"
     },
     {
+      "bytes": 42857,
+      "path": "data/metadata/artifact_member_inventory.csv",
+      "sha256": "7ee108ea06d27ecf49c7c4f8fda5d7cbb8cecd89cb7d05bc5c7ead5fbca7bb8a"
+    },
+    {
       "bytes": 12644,
       "path": "data/metadata/functional_rules.csv",
       "sha256": "3001615ee7d5a5b2eb94cf235a97493d31833f4c5b0a997f7bd74336e25dce75"
@@ -46,6 +51,11 @@
       "sha256": "cb4e3b0466377e9f2beca1fe9d2f4939bc6f7a680c55c56eb14473ab9fc55b03"
     },
     {
+      "bytes": 40400,
+      "path": "data/metadata/rq2_candidate_comparability.csv",
+      "sha256": "db31e2fe5d9e8e263e984ac9d36c33d4c41253e4cb77f0a1ba78eaa85dfa2fd8"
+    },
+    {
       "bytes": 6916,
       "path": "data/metadata/rq2_evidence.csv",
       "sha256": "2a51aea81e70dc8da3548cb7cbacb1f62d9b48653958126615a5859805af6473"
@@ -59,6 +69,16 @@
       "bytes": 43,
       "path": "data/metadata/temporal_links_within_batch.csv",
       "sha256": "f5aeb5d55e7f888faae830e414af6ece10330959810d5a931630174d767bd4d8"
+    },
+    {
+      "bytes": 704,
+      "path": "data/metadata/tool_definition_lockfiles.csv",
+      "sha256": "874e6354b2845119a1e48a8ad26c079427265dcc0603f985f5bcfa85d504ecf5"
+    },
+    {
+      "bytes": 10644,
+      "path": "data/metadata/trace_version_inventory.csv",
+      "sha256": "e04e37f135aa3708838f1fa6354053481bbe59f0b9bbbbe6c8ea1b25f6b40e25"
     },
     {
       "bytes": 61365,
@@ -111,14 +131,364 @@
       "sha256": "c9f8bf51ffdccd1eac39a76ef869eff8d28eb3b7c3801dafe4b15cb916aeb587"
     },
     {
+      "bytes": 352,
+      "path": "results/general/acquisition_batches.csv",
+      "sha256": "5953be51784e94ba4b8f28b945b9aec1de015a20ccff3cb814abc066e75e6a1b"
+    },
+    {
+      "bytes": 85,
+      "path": "results/general/conclusions.csv",
+      "sha256": "f73f68a3bea690cd05e7e215aa3f7b638d2c3be246e6877b9a114a23dae02b29"
+    },
+    {
+      "bytes": 199,
+      "path": "results/general/conclusions_by_cohort.csv",
+      "sha256": "512bab00e3f82b0c9c65eb39d930ba9a41d993e7071dd7a44b9932e232663ee6"
+    },
+    {
+      "bytes": 212,
+      "path": "results/general/coverage_groups.csv",
+      "sha256": "64e36e9d4e4a8311ce9ac145833408bc6fff2f499f69dead9cf88650a0cf9db3"
+    },
+    {
+      "bytes": 490,
+      "path": "results/general/exclusions_rq1.csv",
+      "sha256": "d57610ef134d5da578a4870e6cdd1ed13c8e5d78a49b57230991f57a04bfcbef"
+    },
+    {
+      "bytes": 2248,
+      "path": "results/general/repository_coverage.csv",
+      "sha256": "1a4f3a22a1c5d5b612229830890be268dcdec9e7b89ad28ecb461079ec640a73"
+    },
+    {
+      "bytes": 18021,
+      "path": "results/general/summary.json",
+      "sha256": "4ff6181f97b84d86b7246daad693eba592491e74db3217442829b44682a05166"
+    },
+    {
+      "bytes": 70189,
+      "path": "results/rq1/by_repository/frequencies_scoped.csv",
+      "sha256": "0d9459638e93c9af20d68cdda4c63db340aedebb465b8a747422f087605e8f69"
+    },
+    {
+      "bytes": 24162,
+      "path": "results/rq1/by_repository/run_metrics.csv",
+      "sha256": "c38f32afa6f532a3c00ea144bfebcd014286785e00b2463b1efd61db05d8e53c"
+    },
+    {
+      "bytes": 588,
+      "path": "results/rq1/by_repository/statistics_global.csv",
+      "sha256": "2bf5b5037c6e7b52ee0d20f67d5afc570b4b3e9e19f7221f6f3ca796b9b295da"
+    },
+    {
+      "bytes": 32090,
+      "path": "results/rq1/by_repository/statistics_scoped.csv",
+      "sha256": "0134941383798e6e2de380c8e36b5cdb08708b3b6374b73601568be637c5442d"
+    },
+    {
+      "bytes": 71580,
+      "path": "results/rq1/by_repository/transitions_scoped.csv",
+      "sha256": "86372af1374ddeae149e04f800be7d80300f9edb6d896d56078b133b4d58eec3"
+    },
+    {
+      "bytes": 617,
+      "path": "results/rq1/frequencies/by_category.csv",
+      "sha256": "c41e772b991ae82d1bd1cc7a476d67d4f487a89b0c65500b6d6fd93662f80014"
+    },
+    {
+      "bytes": 6938,
+      "path": "results/rq1/frequencies/by_tool.csv",
+      "sha256": "305ddfb208166e59e80aab3f4b5c085d8e4e94d8222af27d365148f8361f8ed8"
+    },
+    {
+      "bytes": 17709,
+      "path": "results/rq1/frequencies/sensitivity.csv",
+      "sha256": "27549b834b6c822d14fd0445c71f50759762a23cb22a8f45f0b7bd5c5d429ef1"
+    },
+    {
+      "bytes": 1270,
+      "path": "results/rq1/frequencies/sensitivity_overview.csv",
+      "sha256": "0ec670fcbae36bf661517da55c32f7384eb886c6f93d3db5049651dc10828422"
+    },
+    {
+      "bytes": 6947,
+      "path": "results/rq1/frequencies/sensitivity_revision.csv",
+      "sha256": "ff5fb5031f29f9d209adb7799c7e5a854e0bff539745ca87f3a21cc254139c0d"
+    },
+    {
+      "bytes": 67,
+      "path": "results/rq1/frequencies/shell_purpose_restricted.csv",
+      "sha256": "e334b2e2bb6e3fec3858912c32f475c9f8c0abb9800404036f8da12ab3f2895d"
+    },
+    {
+      "bytes": 11335,
+      "path": "results/rq1/sequences/adjacency_reconciliation.csv",
+      "sha256": "2ebf9d555d1da4f3cf441b00bd0339c0644c6896c626dcec758e14f3e5115812"
+    },
+    {
+      "bytes": 322,
+      "path": "results/rq1/sequences/batch_analysis.json",
+      "sha256": "8331321cd87d9113c83e46c3cd5e0e4ac24db83085694cb0f4a9ba3b63e4e923"
+    },
+    {
+      "bytes": 37654,
+      "path": "results/rq1/sequences/chain_patterns.csv",
+      "sha256": "1db7344a4ba8b432a4fef63eea46498aaa3e945fab10b56fed4233964f11a0bf"
+    },
+    {
+      "bytes": 294516,
+      "path": "results/rq1/sequences/record_order.csv",
+      "sha256": "13453a836459a1b09dc76c7825ea6a94d7373ef0f52ad46beca4c10ccfc262ba"
+    },
+    {
+      "bytes": 68414,
+      "path": "results/rq1/sequences/verified_chains.csv",
+      "sha256": "2d2a9dedb7db8d4964b1686681e30fe9bf2854e13e516b9c15804910121b35d3"
+    },
+    {
+      "bytes": 195,
+      "path": "results/rq1/transitions/category_absolute.csv",
+      "sha256": "09164860df6e9cf992410299332bb7b7eb96b7411689dc50b11fe9cd50f95735"
+    },
+    {
+      "bytes": 1581,
+      "path": "results/rq1/transitions/category_long.csv",
+      "sha256": "f864891a4e9d39c4927af78290301f2f687671fd1fac67a5787f845d3637b2f2"
+    },
+    {
+      "bytes": 490,
+      "path": "results/rq1/transitions/category_row_normalized.csv",
+      "sha256": "26ee0efe5ca9127139504de31bd273a9bfe7b5e9c59ff5ce889eaabf56d21265"
+    },
+    {
+      "bytes": 1966,
+      "path": "results/rq1/transitions/category_weighted_pairs.csv",
+      "sha256": "01d2ed1155e27960c7945fba8ae33972bc1448f2fe129d41e8bfcb3562c407c8"
+    },
+    {
+      "bytes": 24292,
+      "path": "results/rq1/transitions/sensitivity_revision.csv",
+      "sha256": "e83c8ea3ea0edd26819aafa70ebadef584328123c904d79ed2d65ec55b26afaf"
+    },
+    {
+      "bytes": 9003,
+      "path": "results/rq1/transitions/tool_absolute.csv",
+      "sha256": "cc6be403a2af42c229b0e405258891edaeecea60799b804a6de5783547d98e1a"
+    },
+    {
+      "bytes": 300209,
+      "path": "results/rq1/transitions/tool_long.csv",
+      "sha256": "cabcd02a922fae45bd45b0640ad894d4371081b45fd8d706ed162a4aaae63674"
+    },
+    {
+      "bytes": 12252,
+      "path": "results/rq1/transitions/tool_row_normalized.csv",
+      "sha256": "2c018649f56e8e9d88a336830559710b9fb7a113bd8470f401f8374570d6adfd"
+    },
+    {
+      "bytes": 21997,
+      "path": "results/rq1/transitions/tool_weighted_pairs.csv",
+      "sha256": "154bdee26ee72a219e5fe9cea4846c31fb194508f584b232fd1ef4ea5f3cd03e"
+    },
+    {
+      "bytes": 6142,
+      "path": "results/rq2/comparisons/group_frequency_differences.csv",
+      "sha256": "bff3a0821dc4610db2ee07e8c7418449798ed4b6b54d8232ef41efa8e68a83f3"
+    },
+    {
+      "bytes": 554,
+      "path": "results/rq2/comparisons/grouped_vs_stratified.csv",
+      "sha256": "bf922b8dc461e029f540064cc91fac0caa0d65bbf14228a51b2256ed69df58c7"
+    },
+    {
+      "bytes": 3987,
+      "path": "results/rq2/comparisons/strata_table_complete.csv",
+      "sha256": "cfe426a4e97be98318b94e4361ab7d97503a4b3cf9e1bf9c3e7514bbbf1dd019"
+    },
+    {
+      "bytes": 8553,
+      "path": "results/rq2/comparisons/within_stratum_categories.csv",
+      "sha256": "4bcc66652f60727c1c9ffe6562c24644533ec6844e165eb99092ab320188ebed"
+    },
+    {
+      "bytes": 9224,
+      "path": "results/rq2/comparisons/within_stratum_differences.csv",
+      "sha256": "64fd218fee52068e71b49d79cf78fea288f501902bf3a9645d56ae8af0dc13d1"
+    },
+    {
+      "bytes": 665,
+      "path": "results/rq2/comparisons/within_stratum_effect_summary.csv",
+      "sha256": "8ba20f0627a2d08109f55865c7aa90b125e95bff2d4dbb0948c4e1bf7f8768b6"
+    },
+    {
+      "bytes": 21422,
+      "path": "results/rq2/comparisons/within_stratum_statistics.csv",
+      "sha256": "8ea55b193b6caa015f9f5817c4097928f60e5255525af4e5fd3a8d98bea20b89"
+    },
+    {
+      "bytes": 17962,
+      "path": "results/rq2/comparisons/within_stratum_tools.csv",
+      "sha256": "bba6b61de207d7e0b05d4a343ee10329af66c859c58f9797ed73beb022f9660b"
+    },
+    {
+      "bytes": 18269,
+      "path": "results/rq2/comparisons/within_stratum_transitions.csv",
+      "sha256": "961a209a6060652977742b1802f7a299e61cd26d4ddcd58417dc0e5d7a27b31a"
+    },
+    {
+      "bytes": 609,
+      "path": "results/rq2/failure/descriptive_statistics.csv",
+      "sha256": "8c36f5490d4ef2b49b917b87e29f94d3d1ba209af4b320689ee265d4a18eaa33"
+    },
+    {
+      "bytes": 589,
+      "path": "results/rq2/failure/frequencies_category.csv",
+      "sha256": "e90b8a220d01d9cb3934928cd8908b72260c8725bca3c30356e57438a0e01a93"
+    },
+    {
+      "bytes": 4370,
+      "path": "results/rq2/failure/frequencies_tool.csv",
+      "sha256": "da897c2918f4314019394f6b626709e67f416c592ba03e1ceb48d6fe96f76713"
+    },
+    {
+      "bytes": 2153,
+      "path": "results/rq2/failure/run_metrics.csv",
+      "sha256": "ebaaffa48474aa71149476daa44ead01ad648360d515d3e1998ee4344ccc9000"
+    },
+    {
+      "bytes": 2208,
+      "path": "results/rq2/failure/sensitivity_category.csv",
+      "sha256": "032eac741eda8372d987e4ecbe647b06bfa9b51593a16ae4a8f5df3c3d22e4ca"
+    },
+    {
+      "bytes": 4094,
+      "path": "results/rq2/failure/verified_chain_patterns.csv",
+      "sha256": "b675b59f8ee6afa886dfa46273060d58a77b69ef5d82c3c2efcc8b5e04aaec4e"
+    },
+    {
+      "bytes": 169,
+      "path": "results/rq2/failure_analysis/by_stage_and_type.csv",
+      "sha256": "68c5bd3e7734f9bbe24f96429db60253f894793e47ddcdd29cb802a441e3006e"
+    },
+    {
+      "bytes": 555,
+      "path": "results/rq2/success/descriptive_statistics.csv",
+      "sha256": "13cd44aa0a2c51a526ab7293fb19cdb1b8bb769141e553e80aedcbc4b0c50706"
+    },
+    {
+      "bytes": 590,
+      "path": "results/rq2/success/frequencies_category.csv",
+      "sha256": "fb6829a5ebd223478c77621a6d868ba945d71370d8c577db355e567bde21ccf4"
+    },
+    {
+      "bytes": 4364,
+      "path": "results/rq2/success/frequencies_tool.csv",
+      "sha256": "f1372a3d97aad67394eba05cd9b30599568196c584f2a5d9346c509d9883d304"
+    },
+    {
+      "bytes": 3496,
+      "path": "results/rq2/success/run_metrics.csv",
+      "sha256": "758e6fb0912fc901e96e8af331ce6bec0f8746d67abf7b7d79e84df546c76b9d"
+    },
+    {
+      "bytes": 2222,
+      "path": "results/rq2/success/sensitivity_category.csv",
+      "sha256": "39724fff894ddd0557e3187439dcc7c58286bf40d8f24ba4f6e80f781071e1f1"
+    },
+    {
+      "bytes": 3654,
+      "path": "results/rq2/success/verified_chain_patterns.csv",
+      "sha256": "91115510f4e6f0024b8be95e30ca4553ac127c29514b24b34cbf83b521a54e85"
+    },
+    {
+      "bytes": 1231,
+      "path": "results/rq2/transitions/category_delta.csv",
+      "sha256": "8fe9e0da6fcb7d02c8bdea5a51797070deab46c6e7944b99378532ad0b50bef3"
+    },
+    {
+      "bytes": 186,
+      "path": "results/rq2/transitions/failure/category_absolute.csv",
+      "sha256": "7d3fef1187dd8734ac0172887b5a828737d0624d49af61eb6310c5b7fb6310fd"
+    },
+    {
+      "bytes": 1356,
+      "path": "results/rq2/transitions/failure/category_long.csv",
+      "sha256": "c8d635448846c8d9987899e822922bfc22df8730a1dbafed5934b6455a0199a3"
+    },
+    {
+      "bytes": 376,
+      "path": "results/rq2/transitions/failure/category_row_normalized.csv",
+      "sha256": "a069256eb7527558a3ae89866049ab97fa50aa11f66ad716a3fb3f2b87ebfadb"
+    },
+    {
+      "bytes": 7237,
+      "path": "results/rq2/transitions/failure/sensitivity_category.csv",
+      "sha256": "d6ff2aee9b9ffad4908678dbde26f4bca82b73854a734479d77eaa2b6f919a6d"
+    },
+    {
+      "bytes": 5360,
+      "path": "results/rq2/transitions/failure/tool_absolute.csv",
+      "sha256": "0c4460bf934df5997a9f2d719f46271bb2a111f579f399ae4443e5b584e846cd"
+    },
+    {
+      "bytes": 142009,
+      "path": "results/rq2/transitions/failure/tool_long.csv",
+      "sha256": "674d9c6818db744a091e31c747e37461c572b3b3e79d3765e44299223a816fa2"
+    },
+    {
+      "bytes": 5731,
+      "path": "results/rq2/transitions/failure/tool_row_normalized.csv",
+      "sha256": "2b0390ab028f40b95235c0fedb350e1de49bba02399fc2217491880eb39de3fb"
+    },
+    {
+      "bytes": 186,
+      "path": "results/rq2/transitions/success/category_absolute.csv",
+      "sha256": "acafb0485efc98be0e385d566a7910bfbe39d56e2464301e3255d1b1a0ee01de"
+    },
+    {
+      "bytes": 1392,
+      "path": "results/rq2/transitions/success/category_long.csv",
+      "sha256": "1557aa8e9a5959a501317b0cc4cc98ebd8bdb0aa214a1c078d1e53cacb39bdf2"
+    },
+    {
+      "bytes": 364,
+      "path": "results/rq2/transitions/success/category_row_normalized.csv",
+      "sha256": "79ce1e23f0e989a0e39d65f1ec51173b59ae82a86dad7407e15b4a3a436d76fc"
+    },
+    {
+      "bytes": 7222,
+      "path": "results/rq2/transitions/success/sensitivity_category.csv",
+      "sha256": "a60d006ca0fe725b15830a8a4635fbe98e5027f228978cd7c790ad298b2e2d3e"
+    },
+    {
+      "bytes": 5360,
+      "path": "results/rq2/transitions/success/tool_absolute.csv",
+      "sha256": "d933106672a2a0097f53cfed00133b9ba5623d27aeff67a7efe6cbb9e4ea3907"
+    },
+    {
+      "bytes": 141342,
+      "path": "results/rq2/transitions/success/tool_long.csv",
+      "sha256": "f95ff0a97343f73276375aec96115176695c11fa793849b0b90a3f5c84230f78"
+    },
+    {
+      "bytes": 5176,
+      "path": "results/rq2/transitions/success/tool_row_normalized.csv",
+      "sha256": "7e924a1fde148fc615c63ee6fc1a9f3c637b3c2f276d947118ee781b33bfa414"
+    },
+    {
+      "bytes": 141176,
+      "path": "results/rq2/transitions/tool_delta.csv",
+      "sha256": "af868fbdb608d504fbe48b943520ea24bfe3ca09d8711f75d8f134943ff350b5"
+    },
+    {
       "bytes": 30888,
       "path": "scripts/analysis.py",
       "sha256": "6f867e23d9a58660aac8b27d5910a5734d735c0d29100cb0c2d670a012cf528e"
     },
     {
-      "bytes": 5061,
+      "bytes": 5139,
       "path": "scripts/apply_revision.py",
-      "sha256": "e754f7ae6a75a7fa64c549243fb0b8dcab0bec56ac5f8af9ceef0307109eebab"
+      "sha256": "1381e516fced022cc5b3f0faf603b0478a434bf199f75fb02eb57c77c815ce74"
     },
     {
       "bytes": 26209,
@@ -146,14 +516,14 @@
       "sha256": "e63df81d1bd882ab438599733542ae109748b181899397ceca586c11623296bb"
     },
     {
-      "bytes": 20830,
+      "bytes": 24460,
       "path": "scripts/recover_sources.py",
-      "sha256": "8a5f9eb9099ba144ff2ef02132849bd2f17017bbed50e6ec269a1479ec7cb4da"
+      "sha256": "b4a6ac3c60c805116d846b9888ab63506e03f5515ab066fe83b24fdc7cbf4d33"
     },
     {
-      "bytes": 3909,
+      "bytes": 4060,
       "path": "scripts/reproduce.py",
-      "sha256": "f3fa6424e190403831e2a5892407a8fd712ddad178f770b93f40979f22ddd68e"
+      "sha256": "f43aa85308db943bb52fd5cb5beabc2e3508a33b4ed81522a5d1d6a928be878a"
     },
     {
       "bytes": 10926,

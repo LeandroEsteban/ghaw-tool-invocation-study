@@ -143,6 +143,35 @@ def rpc_schema_records(z,members,needed):
                     # Only the schema digest is public. Property names and examples may be sensitive.
                     yield key,f,pos,identifier(json.dumps(tool["inputSchema"],sort_keys=True,ensure_ascii=False))
 
+def infrastructure_counts(z, members):
+    result = Counter()
+    for member in members:
+        name = basename(member)
+        if name not in ("rpc-messages.jsonl", "mcp-gateway.log"):
+            continue
+        with z.open(member) as stream:
+            for line in stream:
+                if name=="mcp-gateway.log":
+                    result["gateway_tools_call_lines"]+=b"tools/call" in line
+                    result["gateway_tools_list_lines"]+=b"tools/list" in line
+                    continue
+                if b"tools/call" not in line and b"tools/list" not in line:
+                    continue
+                try:
+                    record=json.loads(line)
+                except ValueError:
+                    continue
+                payload=record.get("payload")
+                if isinstance(payload,dict):
+                    method=payload.get("method")
+                    if method in ("tools/call","tools/list"):
+                        result["rpc_" + method.replace("/","_")] += 1
+                        if isinstance(payload.get("id"),(int,str)):
+                            result["rpc_" + method.replace("/","_") + "_with_id"] += 1
+    return {key:result[key] for key in ("gateway_tools_call_lines","gateway_tools_list_lines",
+            "rpc_tools_call","rpc_tools_list","rpc_tools_call_with_id","rpc_tools_list_with_id")}
+
+
 def recover(package, stage3, extension):
     roots={"etapa3":stage3,"ampliacion":extension}
     runs=read_csv(package/"data/processed/runs.csv")
@@ -158,6 +187,7 @@ def recover(package, stage3, extension):
     schema_examples = {}
     cq, cr, counts = Counter(), Counter(), Counter()
     audit_rows, batches_rows, relations, inside, purposes = [], [], [], [], []
+    metadata, artifacts = [], []
     definitive_ids=set()
     hash_seen=set()
     for run in runs:
@@ -173,6 +203,13 @@ def recover(package, stage3, extension):
         counts["original_zips_verified"]+=1
         with ZipFile(path) as z:
             members=[f for f in z.namelist() if not f.endswith("/")]
+            groups=Counter(basename(f) for f in members)
+            artifacts.append({"run_key":rk,"archive_ref":run["archive_ref"],"store":run["source_store"],
+                              "stdio":groups["agent-stdio.log"],"projection":groups["agent-session.jsonl"],
+                              "native":groups["events.jsonl"],"rpc":groups["rpc-messages.jsonl"],"gateway":groups["mcp-gateway.log"],
+                              "tool_catalog":groups["tools.json"],"workflow_lock_candidates":sum(f.endswith((".lock.yml",".lock.yaml")) for f in members),
+                              "aw_metadata":groups["aw_info.json"],"firewall_config":groups["awf-config.json"],
+                              **infrastructure_counts(z,members)})
             if not run["trace_member"] or not evs[rk]:
                 continue
             raw=z.read(run["trace_member"])
@@ -189,6 +226,12 @@ def recover(package, stage3, extension):
                     check(hashlib.sha256(native_raw).hexdigest()==run["native_sha256"],f"Native hash differs for {rk}")
                     native=json_lines(native_raw)
                     nt_rec=recorded_calls(native)
+                init=next((e["data"] for e in projected.values() if e["type"]=="session.init"),{})
+                md={key:str(init[key]) for key in ("sourceEngine","copilotVersion","version") if
+                    key in init and SLUG.fullmatch(str(init[key])) and not SENSITIVE.search(str(init[key]))}
+                metadata.append({"run_key":rk,"profile":run["profile"],"source_engine":md.get("sourceEngine",""),
+                                 "engine_version":md.get("copilotVersion",""),"session_schema_version":md.get("version",""),
+                                 **aw_versions(z,members)})
                 v["restarts"]=sum(e["type"]=="session.resume" for e in projected.values())
                 if q1:
                     check(nt_rec is not None and all(set(p)==set(n) for p,n in zip(proj,nt_rec)),"Native request/start/finish ID sets differ")
@@ -302,6 +345,8 @@ def recover(package, stage3, extension):
                    dict(zip(("rpc_schema_run_key","rpc_schema_member","rpc_schema_line","rpc_schema_sha256"),rr)))
     data=package/"data/metadata"
     csv_file(data/"identity_recovery.csv",out)
+    csv_file(data/"trace_version_inventory.csv",metadata)
+    csv_file(data/"artifact_member_inventory.csv",artifacts)
     csv_file(data/"shell_purpose_restricted.csv",purposes)
     for name,rows in (("request_batches",batches_rows),("ordered_batch_boundaries",relations),
                       ("temporal_links_within_batch",inside)):
@@ -315,6 +360,24 @@ def recover(package, stage3, extension):
     print("Verified",counts["original_zips_verified"],"archive hashes and",
           count_rq1["strict_timestamp_support"],"RQ1 transitions by timestamp")
 
+
+def aw_versions(z,members):
+    fields = {"agent_version": "aw_info_agent_version", "awf_version": "awf_version",
+              "cli_version": "gh_aw_cli_version"}
+    versions = dict.fromkeys(fields.values(), "")
+    for f in members:
+        if basename(f)!="aw_info.json" or z.getinfo(f).file_size>50000:
+            continue
+        try:
+            value=json.loads(z.read(f))
+        except ValueError:
+            continue
+        if isinstance(value,dict):
+            for k, column in fields.items():
+                v=value.get(k)
+                if isinstance(v,str) and re.fullmatch(r'v?\d+\.\d+\.\d+(?:[-.][a-zA-Z0-9._-]{1,15})?',v):
+                    versions[column] = v
+    return versions
 
 def runs_evidence(tool):
     return "sha256_recomputed_from_original_name" if tool.startswith("unknown/") else "original_event_or_header"

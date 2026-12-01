@@ -1,0 +1,610 @@
+{
+  "general": {
+    "acquired": 454,
+    "conclusions": {
+      "action_required": 1,
+      "cancelled": 3,
+      "failure": 123,
+      "skipped": 48,
+      "success": 279
+    },
+    "coverage_groups": {
+      "failure_post_instrumental": 18,
+      "failure_pre_instrumental": 11,
+      "missing_or_incomplete_evidence": 238,
+      "other_technical_conclusion": 52,
+      "success_analyzable_screen": 132,
+      "success_no_captured_calls_coverage_unknown": 3
+    },
+    "failure_stages": {
+      "post": 18,
+      "pre": 11,
+      "unknown": 94
+    },
+    "list_at_api_limit": 2,
+    "listed": 10300,
+    "raw_invocations": 6173,
+    "raw_pairs": 2270,
+    "repos": 25,
+    "saved": 346,
+    "workflows_acquired": 49,
+    "workflows_inventoried": 111,
+    "workflows_with_listed_runs": 50
+  },
+  "inference": {
+    "confidence_intervals": false,
+    "human_independent_review": "pending",
+    "reason": "targeted scouting, one failure per stratum and clustered observations",
+    "tests": false
+  },
+  "provenance": {
+    "acquisition_max_utc": "2026-11-30T18:08:55.656604+00:00",
+    "acquisition_min_utc": "2026-11-30T02:51:16.244469+00:00",
+    "catalog_attribution": {
+      "authors": [
+        "Pablo Valenzuela-Toledo",
+        "Timo Kehrer",
+        "Sebastiano Panichella"
+      ],
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "name": "GitHub Agentic Workflows History (GHAW-H)",
+      "source": "https://doi.org/10.5281/zenodo.22084012",
+      "use": "Subset of repository and workflow metadata"
+    },
+    "catalog_revision": "9ccc840bd7e96fd90db3a16548d5482c2833c47d",
+    "historical_recomputed": 404,
+    "listed_window_utc": [
+      "2026-09-01T00:00:00Z",
+      "2026-11-29T23:00:00Z"
+    ],
+    "parser_sources": [
+      {
+        "file": "scripts/avance3_pipeline.py",
+        "sha256": "1107bfd7f691e889d8d19cc2ffecd49456061a530c9362c9592c04bccc0ebe04",
+        "source": "study_repository"
+      },
+      {
+        "file": "scripts/avance4_session.py",
+        "sha256": "62da1f01ef3225e14262f4c523a643af7397ec43f73c0f098ed6dd73d34ecc48",
+        "source": "study_repository"
+      },
+      {
+        "file": "scripts/avance4_consolidate.py",
+        "sha256": "8eb0ce952293aeae21667367e35163908f75640a88da2af20b497a513251a65c",
+        "source": "study_repository"
+      },
+      {
+        "file": "scripts/avance4_collect.py",
+        "sha256": "29a39bd6805112ced94a7b249786bc2b01bfcf80b6fd607d641f6efdd519ce24",
+        "source": "study_repository"
+      }
+    ],
+    "pilot_commit": "c70a9816d068075c972d8c343edbd4be57a4f955",
+    "pilot_tag": "etapa2",
+    "private_originals": {
+      "attempt_receipts": 454,
+      "compressed_bytes": 618143061,
+      "largest_bytes": 63504284,
+      "saved_zips": 346
+    },
+    "scout_reference_rq2": {
+      "failure": 10,
+      "strata": 10,
+      "success": 16
+    },
+    "screened_repositories": 86,
+    "selection_sources": [
+      {
+        "file": "screen-00-22.json",
+        "sha256": "19059be960d453e9b192b925752c57b27d40c7cba3b25035a6145a962d20dec2",
+        "source": "etapa3"
+      },
+      {
+        "file": "screen-22-65.json",
+        "sha256": "afc768b39a88e154f0d6e7799bf04d1aea2f77f6a3247cedc30932323ec5c059",
+        "source": "ampliacion"
+      },
+      {
+        "file": "screen-65-86.json",
+        "sha256": "eefffd73b7c1fb47aa334af7a79dfd795c413ab95a9d89b0488eeb6fae8359d2",
+        "source": "ampliacion"
+      },
+      {
+        "file": "repositorios-25.csv",
+        "sha256": "12e4ce701176ad8d817d2f80055d8474a2abb73eac91d8554c72133faced0c11",
+        "source": "ampliacion"
+      },
+      {
+        "file": "comparaciones-rq2.csv",
+        "sha256": "16eb30d991a99b23c9bf12f6919841b3856c701549045946b81a05ace285e95c",
+        "source": "ampliacion"
+      },
+      {
+        "file": "resumen-ampliacion.json",
+        "sha256": "fae360ef4c33d0aa3a484d954af61e7f534dcc34f008cb545143b177c2f39923",
+        "source": "ampliacion"
+      },
+      {
+        "file": "batch-main.json",
+        "sha256": "3d0fda718aaae7bbfcdcdb4f64e3575f5a15a05184ccac21ca624cdfaae60ed6",
+        "source": "etapa3"
+      },
+      {
+        "file": "batch-recent.json",
+        "sha256": "fc96587bba59115910719b13d91528a08b2f031adfe035d293baf5f390d458ab",
+        "source": "etapa3"
+      },
+      {
+        "file": "batch-compatible.json",
+        "sha256": "60112e9caafc2dcd32171050ae38505c8c0d699db1328bf63ce50aa97f6f4f4e",
+        "source": "etapa3"
+      },
+      {
+        "file": "rq2-configs.json",
+        "sha256": "7d53b66dadec31786bf6b8e4f9b614d4d921c317a83469d1530232000b7f6529",
+        "source": "etapa3"
+      },
+      {
+        "file": "catalog.json",
+        "sha256": "26c104190e30e95a9164edf31480790b8901ec748789c384854e64653abc6738",
+        "source": "etapa3"
+      }
+    ],
+    "source_receipt_scope": {
+      "ampliacion": {
+        "all_receipts": 106,
+        "in_scope": 50,
+        "outside_25_repositories": 56
+      },
+      "etapa3": {
+        "all_receipts": 494,
+        "in_scope": 404,
+        "outside_25_repositories": 90
+      }
+    },
+    "trace_events_checked": 53,
+    "trace_runs_checked": 20
+  },
+  "rq1": {
+    "categories": [
+      {
+        "count": 2394,
+        "level": "Retrieval",
+        "repositories": 25,
+        "repositories_with_denominator": 25,
+        "runs": 141,
+        "runs_present": 69,
+        "runs_with_denominator": 141,
+        "share_equal_repository": 0.32253322853318617,
+        "share_equal_run": 0.2835834973974617,
+        "share_pooled": 0.6135315222962583
+      },
+      {
+        "count": 1247,
+        "level": "Processing/Execution",
+        "repositories": 25,
+        "repositories_with_denominator": 25,
+        "runs": 141,
+        "runs_present": 120,
+        "runs_with_denominator": 141,
+        "share_equal_repository": 0.4643168930708484,
+        "share_equal_run": 0.49756667721568776,
+        "share_pooled": 0.3195797027165556
+      },
+      {
+        "count": 180,
+        "level": "Modification",
+        "repositories": 25,
+        "repositories_with_denominator": 25,
+        "runs": 141,
+        "runs_present": 48,
+        "runs_with_denominator": 141,
+        "share_equal_repository": 0.09320570402212411,
+        "share_equal_run": 0.0730640914061173,
+        "share_pooled": 0.04613018964633521
+      },
+      {
+        "count": 79,
+        "level": "Control",
+        "repositories": 25,
+        "repositories_with_denominator": 25,
+        "runs": 141,
+        "runs_present": 72,
+        "runs_with_denominator": 141,
+        "share_equal_repository": 0.1198386373688394,
+        "share_equal_run": 0.1456129727367724,
+        "share_pooled": 0.020246027678113787
+      },
+      {
+        "count": 2,
+        "level": "Unclassified",
+        "repositories": 25,
+        "repositories_with_denominator": 25,
+        "runs": 141,
+        "runs_present": 2,
+        "runs_with_denominator": 141,
+        "share_equal_repository": 0.00010553700500194445,
+        "share_equal_run": 0.0001727612439608461,
+        "share_pooled": 0.0005125576627370579
+      }
+    ],
+    "invocations": 3902,
+    "pairs": 701,
+    "repositories": 25,
+    "runs": 141,
+    "sequence_repositories": 14,
+    "sequence_runs": 61,
+    "sequence_workflows": 22,
+    "statistics": [
+      {
+        "iqr": 17.0,
+        "max": 809,
+        "mean": 27.673758865248228,
+        "median": 5,
+        "metric": "invocations",
+        "min": 2,
+        "n": 141,
+        "q1": 3.0,
+        "q3": 20.0,
+        "sd": 79.41891610350599
+      },
+      {
+        "iqr": 3.0,
+        "max": 16,
+        "mean": 3.4539007092198584,
+        "median": 2,
+        "metric": "distinct_tools",
+        "min": 1,
+        "n": 141,
+        "q1": 2.0,
+        "q3": 5.0,
+        "sd": 2.747661804165666
+      },
+      {
+        "iqr": 12.0,
+        "max": 95,
+        "mean": 11.491803278688524,
+        "median": 3,
+        "metric": "orderable_pairs",
+        "min": 1,
+        "n": 61,
+        "q1": 2.0,
+        "q3": 14.0,
+        "sd": 19.591344135288992
+      },
+      {
+        "iqr": 4.0,
+        "max": 85,
+        "mean": 8.147540983606557,
+        "median": 4,
+        "metric": "longest_verified_chain",
+        "min": 2,
+        "n": 61,
+        "q1": 3.0,
+        "q3": 7.0,
+        "sd": 12.625154871094677
+      },
+      {
+        "iqr": 0.5476190476190476,
+        "max": 1.0,
+        "mean": 0.5094538898028245,
+        "median": 0.5,
+        "metric": "tool_repeat",
+        "min": 0.0,
+        "n": 61,
+        "q1": 0.21428571428571427,
+        "q3": 0.7619047619047619,
+        "sd": 0.3550362448570217
+      },
+      {
+        "iqr": 0.4971428571428571,
+        "max": 1.0,
+        "mean": 0.5406595102098039,
+        "median": 0.6,
+        "metric": "category_repeat",
+        "min": 0.0,
+        "n": 61,
+        "q1": 0.36,
+        "q3": 0.8571428571428571,
+        "sd": 0.36191458984611863
+      }
+    ],
+    "tools": 44,
+    "top_tools": [
+      {
+        "count": 1171,
+        "level": "local/execution/shell",
+        "repositories": 25,
+        "repositories_with_denominator": 25,
+        "runs": 141,
+        "runs_present": 120,
+        "runs_with_denominator": 141,
+        "share_equal_repository": 0.46213787510028376,
+        "share_equal_run": 0.49548034418715864,
+        "share_pooled": 0.3001025115325474,
+        "tool_name": "shell"
+      },
+      {
+        "count": 714,
+        "level": "github/mcp/issue_read",
+        "repositories": 25,
+        "repositories_with_denominator": 25,
+        "runs": 141,
+        "runs_present": 28,
+        "runs_with_denominator": 141,
+        "share_equal_repository": 0.06956103781425411,
+        "share_equal_run": 0.08692736220438685,
+        "share_pooled": 0.18298308559712967,
+        "tool_name": "issue_read"
+      },
+      {
+        "count": 314,
+        "level": "local/native/view",
+        "repositories": 25,
+        "repositories_with_denominator": 25,
+        "runs": 141,
+        "runs_present": 23,
+        "runs_with_denominator": 141,
+        "share_equal_repository": 0.07474130768811772,
+        "share_equal_run": 0.021762257478914766,
+        "share_pooled": 0.08047155304971809,
+        "tool_name": "view"
+      },
+      {
+        "count": 277,
+        "level": "unknown/c50c0ba01e6181550160db1a043669b733a9a6716c0e019ffbc73a6880d6a1a5",
+        "repositories": 25,
+        "repositories_with_denominator": 25,
+        "runs": 141,
+        "runs_present": 31,
+        "runs_with_denominator": 141,
+        "share_equal_repository": 0.05546545943574702,
+        "share_equal_run": 0.06713831528044939,
+        "share_pooled": 0.07098923628908252,
+        "tool_name": "pull_request_read"
+      },
+      {
+        "count": 269,
+        "level": "unknown/66c13a3c96e9f9008af1c97dce03842ab421afa77f52291b0f9c3c273ecc77c8",
+        "repositories": 25,
+        "repositories_with_denominator": 25,
+        "runs": 141,
+        "runs_present": 4,
+        "runs_with_denominator": 141,
+        "share_equal_repository": 0.005614074503101982,
+        "share_equal_run": 0.008958629526226568,
+        "share_pooled": 0.06893900563813429,
+        "tool_name": "search_kbe_issues"
+      },
+      {
+        "count": 195,
+        "level": "unknown/c8d91e454e0742f169d9cd495d424a878ba149a89909f57f58f0887197be75bb",
+        "repositories": 25,
+        "repositories_with_denominator": 25,
+        "runs": 141,
+        "runs_present": 3,
+        "runs_with_denominator": 141,
+        "share_equal_repository": 0.004639976941402771,
+        "share_equal_run": 0.005254003321853078,
+        "share_pooled": 0.04997437211686315,
+        "tool_name": "get_file_contents"
+      },
+      {
+        "count": 126,
+        "level": "unknown/9b5f05460d1875f07cdac57dfa709f7361a5188e41f408fbe5a7f791d76051ea",
+        "repositories": 25,
+        "repositories_with_denominator": 25,
+        "runs": 141,
+        "runs_present": 24,
+        "runs_with_denominator": 141,
+        "share_equal_repository": 0.0183350837156638,
+        "share_equal_run": 0.017195598563607608,
+        "share_pooled": 0.03229113275243465,
+        "tool_name": "search_pull_requests"
+      },
+      {
+        "count": 107,
+        "level": "unknown/b0ccec5d65b3b92de58ec42c73a2c97d65205e60aafb72a89bee47d7b97e5c42",
+        "repositories": 25,
+        "repositories_with_denominator": 25,
+        "runs": 141,
+        "runs_present": 12,
+        "runs_with_denominator": 141,
+        "share_equal_repository": 0.005792330406593679,
+        "share_equal_run": 0.0067825896016404106,
+        "share_pooled": 0.0274218349564326,
+        "tool_name": "skill"
+      },
+      {
+        "count": 94,
+        "level": "github/mcp/search_issues",
+        "repositories": 25,
+        "repositories_with_denominator": 25,
+        "runs": 141,
+        "runs_present": 20,
+        "runs_with_denominator": 141,
+        "share_equal_repository": 0.013086993975839192,
+        "share_equal_run": 0.030889965299946066,
+        "share_pooled": 0.02409021014864172,
+        "tool_name": "search_issues"
+      },
+      {
+        "count": 93,
+        "level": "unknown/992b3e852d3a868f63c53e3d4fa5bb9e0f40a1994c075fc195ca2ce58445f81d",
+        "repositories": 25,
+        "repositories_with_denominator": 25,
+        "runs": 141,
+        "runs_present": 11,
+        "runs_with_denominator": 141,
+        "share_equal_repository": 0.007622499024868029,
+        "share_equal_run": 0.003407747852454466,
+        "share_pooled": 0.023833931317273193,
+        "tool_name": "rg"
+      }
+    ],
+    "workflows": 34
+  },
+  "rq2": {
+    "failure": 10,
+    "new_strata_vs_scout": 0,
+    "pairs_failure": 79,
+    "pairs_success": 71,
+    "repositories": 7,
+    "sequence_failure": 6,
+    "sequence_strata": 6,
+    "sequence_success": 12,
+    "statistics": {
+      "failure": [
+        {
+          "iqr": 47.75,
+          "max": 122,
+          "mean": 46.6,
+          "median": 46.5,
+          "metric": "invocations",
+          "min": 1,
+          "n": 10,
+          "q1": 12.25,
+          "q3": 60.0,
+          "sd": 38.8335479250151
+        },
+        {
+          "iqr": 6.0,
+          "max": 10,
+          "mean": 6,
+          "median": 6.5,
+          "metric": "distinct_tools",
+          "min": 1,
+          "n": 10,
+          "q1": 3.0,
+          "q3": 9.0,
+          "sd": 3.496029493900505
+        },
+        {
+          "iqr": 14.25,
+          "max": 27,
+          "mean": 13.166666666666666,
+          "median": 15.0,
+          "metric": "orderable_pairs",
+          "min": 1,
+          "n": 6,
+          "q1": 4.5,
+          "q3": 18.75,
+          "sd": 10.225784403490358
+        },
+        {
+          "iqr": 5.5,
+          "max": 12,
+          "mean": 7,
+          "median": 7.5,
+          "metric": "longest_verified_chain",
+          "min": 2,
+          "n": 6,
+          "q1": 4.0,
+          "q3": 9.5,
+          "sd": 3.898717737923586
+        },
+        {
+          "iqr": 0.2632797270955165,
+          "max": 1.0,
+          "mean": 0.596572449642625,
+          "median": 0.5462962962962963,
+          "metric": "tool_repeat",
+          "min": 0.3333333333333333,
+          "n": 6,
+          "q1": 0.4375,
+          "q3": 0.7007797270955165,
+          "sd": 0.24225291126046788
+        },
+        {
+          "iqr": 0.2517056530214425,
+          "max": 1.0,
+          "mean": 0.6212638076673165,
+          "median": 0.5648148148148149,
+          "metric": "category_repeat",
+          "min": 0.4166666666666667,
+          "n": 6,
+          "q1": 0.4583333333333333,
+          "q3": 0.7100389863547758,
+          "sd": 0.22122360705904562
+        }
+      ],
+      "success": [
+        {
+          "iqr": 47.5,
+          "max": 150,
+          "mean": 33.6875,
+          "median": 19.0,
+          "metric": "invocations",
+          "min": 3,
+          "n": 16,
+          "q1": 3.75,
+          "q3": 51.25,
+          "sd": 40.73609169602144
+        },
+        {
+          "iqr": 5.5,
+          "max": 11,
+          "mean": 4.8125,
+          "median": 3.0,
+          "metric": "distinct_tools",
+          "min": 1,
+          "n": 16,
+          "q1": 2.0,
+          "q3": 7.5,
+          "sd": 3.52550232827418
+        },
+        {
+          "iqr": 2.5,
+          "max": 26,
+          "mean": 5.916666666666667,
+          "median": 2.5,
+          "metric": "orderable_pairs",
+          "min": 2,
+          "n": 12,
+          "q1": 2.0,
+          "q3": 4.5,
+          "sd": 7.46456274470896
+        },
+        {
+          "iqr": 1.5,
+          "max": 10,
+          "mean": 4.583333333333333,
+          "median": 3.0,
+          "metric": "longest_verified_chain",
+          "min": 3,
+          "n": 12,
+          "q1": 3.0,
+          "q3": 4.5,
+          "sd": 2.6784776318353725
+        },
+        {
+          "iqr": 0.25,
+          "max": 1.0,
+          "mean": 0.6367521367521367,
+          "median": 0.5833333333333333,
+          "metric": "tool_repeat",
+          "min": 0.3076923076923077,
+          "n": 12,
+          "q1": 0.5,
+          "q3": 0.75,
+          "sd": 0.2474744425291997
+        },
+        {
+          "iqr": 0.25,
+          "max": 1.0,
+          "mean": 0.6399572649572649,
+          "median": 0.5833333333333333,
+          "metric": "category_repeat",
+          "min": 0.3333333333333333,
+          "n": 12,
+          "q1": 0.5,
+          "q3": 0.75,
+          "sd": 0.24303447529340524
+        }
+      ]
+    },
+    "strata": 10,
+    "success": 16
+  }
+}

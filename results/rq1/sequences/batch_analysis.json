@@ -1,0 +1,10 @@
+{
+  "boundaries_supported_in_both_sources": 1316,
+  "complementary_boundaries_involving_multi": 615,
+  "multi_tool_batches": 515,
+  "request_batches": 1495,
+  "runs_with_complementary_boundaries": 48,
+  "strict_singleton_boundaries": 701,
+  "structured_runs": 80,
+  "within_batch_finish_before_start_links": 0
+}

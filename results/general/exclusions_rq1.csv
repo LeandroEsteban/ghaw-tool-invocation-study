@@ -1,0 +1,11 @@
+scope,reason,run_attempts
+attempted,agent_artifact_absent,108
+attempted,failure_pre_instrumental,11
+attempted,legacy_bounds_not_demonstrated,27
+attempted,legacy_bounds_not_demonstrated|legacy_partial_or_unrecognized_headers,16
+attempted,legacy_partial_or_unrecognized_headers,124
+attempted,missing_or_incomplete_evidence,13
+attempted,targeted_followup_outside_rq1,14
+not_attempted,historical_pilot_id,6
+not_attempted,not_acquired,9818
+not_attempted,rerun_attempt_binding_not_established,22

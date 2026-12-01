@@ -77,6 +77,7 @@ def verify_comparability(data):
                      "event", "profile", "head_sha", "conclusion", "configuration_blob_sha", "rq2_stratum")} |
                     {"verified_configuration": bool(cfg), "opposite_before_configuration": has_context,
                      "opposite_with_same_verified_blob": has_config, "rq2_audit_reason": reason})
+    csv_file(data.parent / "metadata/rq2_candidate_comparability.csv", rows)
     statuses = {r["run_key"]: r for r in rows}
     exclusions = read_csv(data / "excluded_runs.csv")
     for r in exclusions:

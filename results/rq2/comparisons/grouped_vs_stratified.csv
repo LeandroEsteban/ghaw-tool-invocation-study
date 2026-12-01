@@ -1,0 +1,7 @@
+metric,success_n,failure_n,success_pooled_median,failure_pooled_median,pooled_median_difference_failure_minus_success,within_stratum_median_difference,strata,positive,negative,equal
+invocations,16,10,19.0,46.5,27.5,-0.5,10,4,5,1
+distinct_tools,16,10,3.0,6.5,3.5,0.0,10,2,2,6
+orderable_pairs,12,6,2.5,15.0,12.5,4.5,6,3,2,1
+longest_verified_chain,12,6,3.0,7.5,4.5,2.0,6,4,1,1
+tool_repeat,12,6,0.5833333333333333,0.5462962962962963,-0.03703703703703698,0.0,6,2,2,2
+category_repeat,12,6,0.5833333333333333,0.5648148148148149,-0.01851851851851838,0.0,6,2,2,2

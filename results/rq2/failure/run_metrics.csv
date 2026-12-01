@@ -1,0 +1,11 @@
+run_key,repository,workflow_key,conclusion,profile,sample_batch,rq1,rq2,rq2_stratum,invocations,distinct_tools,orderable_pairs,longest_verified_chain,tool_repeat,category_repeat
+asizikov-demos/copilot-user-level-statistics-viewer:269931698:43425188867:1,asizikov-demos/copilot-user-level-statistics-viewer,asizikov-demos/copilot-user-level-statistics-viewer:269931698,failure,copilot-session-paired-v1,sondeo_rq2,False,True,1374152e8157f514,60,6,19,10,0.7368421052631579,0.7368421052631579
+dotnet/android:262524252:40700757014:1,dotnet/android,dotnet/android:262524252,failure,copilot-session-paired-v1,sondeo_rq2,False,True,af723d28aec27891,1,1,,,,
+dotnet/runtime:291943503:41966804392:1,dotnet/runtime,dotnet/runtime:291943503,failure,copilot-session-paired-v1,compatible_supplement,True,True,986d1a9501a06332,42,7,,,,
+dotnet/runtime:291943503:42561030676:1,dotnet/runtime,dotnet/runtime:291943503,failure,copilot-session-paired-v1,recent_supplement,True,True,646f2b333c5307fb,85,9,,,,
+fideus-labs/ngff-zarr:240793040:42588755811:1,fideus-labs/ngff-zarr,fideus-labs/ngff-zarr:240793040,failure,copilot-session-paired-v1,sondeo_rq2,False,True,441a09a9183267b4,2,1,1,2,1.0,1.0
+githubnext/agentics:235130812:42567382548:1,githubnext/agentics,githubnext/agentics:235130812,failure,copilot-session-paired-v1,recent_supplement,True,True,73455252e5cc78d1,3,2,2,3,0.5,0.5
+microsoft/vstest:275332757:39097001911:1,microsoft/vstest,microsoft/vstest:275332757,failure,copilot-session-paired-v1,compatible_supplement,True,True,60bdf49c973463b5,51,9,27,12,0.5925925925925926,0.6296296296296297
+mono/skiasharp:263803866:43364386232:1,mono/skiasharp,mono/skiasharp:263803866,failure,copilot-session-paired-v1,sondeo_rq2,False,True,3f58d1e3c1d07225,40,9,,,,
+mono/skiasharp:267463872:46232435267:1,mono/skiasharp,mono/skiasharp:267463872,failure,copilot-session-paired-v1,cobertura_reciente,True,True,317e4a70d419a16d,60,6,12,7,0.4166666666666667,0.4166666666666667
+mono/skiasharp:273469636:44903813919:1,mono/skiasharp,mono/skiasharp:273469636,failure,copilot-session-paired-v1,sondeo_rq2,False,True,cba8d6621e30139f,122,10,18,8,0.3333333333333333,0.4444444444444444

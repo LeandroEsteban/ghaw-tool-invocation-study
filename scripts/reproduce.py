@@ -65,8 +65,9 @@ def main():
         from build_data import build
         from recover_sources import recover
         build(args.stage3, args.extension, args.output)
-        relative_rules = Path("data/metadata/functional_rules.csv")
-        copyfile(dataset / relative_rules, args.output / relative_rules)
+        for filename in ("functional_rules.csv", "tool_definition_lockfiles.csv"):
+            relative = Path("data/metadata") / filename
+            copyfile(dataset / relative, args.output / relative)
         recover(args.output, args.stage3, args.extension)
         revise(args.output)
         dataset = args.output
