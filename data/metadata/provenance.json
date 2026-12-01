@@ -1,0 +1,129 @@
+{
+  "acquisition_max_utc": "2026-11-30T18:08:55.656604+00:00",
+  "acquisition_min_utc": "2026-11-30T02:51:16.244469+00:00",
+  "catalog_attribution": {
+    "authors": [
+      "Pablo Valenzuela-Toledo",
+      "Timo Kehrer",
+      "Sebastiano Panichella"
+    ],
+    "license": "CC-BY-4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "name": "GitHub Agentic Workflows History (GHAW-H)",
+    "source": "https://doi.org/10.5281/zenodo.22084012",
+    "use": "Subset of repository and workflow metadata"
+  },
+  "catalog_revision": "9ccc840bd7e96fd90db3a16548d5482c2833c47d",
+  "historical_recomputed": 404,
+  "listed_window_utc": [
+    "2026-09-01T00:00:00Z",
+    "2026-11-29T23:00:00Z"
+  ],
+  "parser_sources": [
+    {
+      "file": "scripts/avance3_pipeline.py",
+      "sha256": "1107bfd7f691e889d8d19cc2ffecd49456061a530c9362c9592c04bccc0ebe04",
+      "source": "study_repository"
+    },
+    {
+      "file": "scripts/avance4_session.py",
+      "sha256": "62da1f01ef3225e14262f4c523a643af7397ec43f73c0f098ed6dd73d34ecc48",
+      "source": "study_repository"
+    },
+    {
+      "file": "scripts/avance4_consolidate.py",
+      "sha256": "8eb0ce952293aeae21667367e35163908f75640a88da2af20b497a513251a65c",
+      "source": "study_repository"
+    },
+    {
+      "file": "scripts/avance4_collect.py",
+      "sha256": "29a39bd6805112ced94a7b249786bc2b01bfcf80b6fd607d641f6efdd519ce24",
+      "source": "study_repository"
+    }
+  ],
+  "pilot_commit": "c70a9816d068075c972d8c343edbd4be57a4f955",
+  "pilot_tag": "etapa2",
+  "private_originals": {
+    "attempt_receipts": 454,
+    "compressed_bytes": 618143061,
+    "largest_bytes": 63504284,
+    "saved_zips": 346
+  },
+  "scout_reference_rq2": {
+    "failure": 10,
+    "strata": 10,
+    "success": 16
+  },
+  "screened_repositories": 86,
+  "selection_sources": [
+    {
+      "file": "screen-00-22.json",
+      "sha256": "19059be960d453e9b192b925752c57b27d40c7cba3b25035a6145a962d20dec2",
+      "source": "etapa3"
+    },
+    {
+      "file": "screen-22-65.json",
+      "sha256": "afc768b39a88e154f0d6e7799bf04d1aea2f77f6a3247cedc30932323ec5c059",
+      "source": "ampliacion"
+    },
+    {
+      "file": "screen-65-86.json",
+      "sha256": "eefffd73b7c1fb47aa334af7a79dfd795c413ab95a9d89b0488eeb6fae8359d2",
+      "source": "ampliacion"
+    },
+    {
+      "file": "repositorios-25.csv",
+      "sha256": "12e4ce701176ad8d817d2f80055d8474a2abb73eac91d8554c72133faced0c11",
+      "source": "ampliacion"
+    },
+    {
+      "file": "comparaciones-rq2.csv",
+      "sha256": "16eb30d991a99b23c9bf12f6919841b3856c701549045946b81a05ace285e95c",
+      "source": "ampliacion"
+    },
+    {
+      "file": "resumen-ampliacion.json",
+      "sha256": "fae360ef4c33d0aa3a484d954af61e7f534dcc34f008cb545143b177c2f39923",
+      "source": "ampliacion"
+    },
+    {
+      "file": "batch-main.json",
+      "sha256": "3d0fda718aaae7bbfcdcdb4f64e3575f5a15a05184ccac21ca624cdfaae60ed6",
+      "source": "etapa3"
+    },
+    {
+      "file": "batch-recent.json",
+      "sha256": "fc96587bba59115910719b13d91528a08b2f031adfe035d293baf5f390d458ab",
+      "source": "etapa3"
+    },
+    {
+      "file": "batch-compatible.json",
+      "sha256": "60112e9caafc2dcd32171050ae38505c8c0d699db1328bf63ce50aa97f6f4f4e",
+      "source": "etapa3"
+    },
+    {
+      "file": "rq2-configs.json",
+      "sha256": "7d53b66dadec31786bf6b8e4f9b614d4d921c317a83469d1530232000b7f6529",
+      "source": "etapa3"
+    },
+    {
+      "file": "catalog.json",
+      "sha256": "26c104190e30e95a9164edf31480790b8901ec748789c384854e64653abc6738",
+      "source": "etapa3"
+    }
+  ],
+  "source_receipt_scope": {
+    "ampliacion": {
+      "all_receipts": 106,
+      "in_scope": 50,
+      "outside_25_repositories": 56
+    },
+    "etapa3": {
+      "all_receipts": 494,
+      "in_scope": 404,
+      "outside_25_repositories": 90
+    }
+  },
+  "trace_events_checked": 53,
+  "trace_runs_checked": 20
+}
