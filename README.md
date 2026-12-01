@@ -1,6 +1,6 @@
 # Patrones de Invocación de Herramientas en GitHub Agentic Workflows
 
-**Lian Canio** y **Leandro Matamoros** · Universidad de La Frontera, Temuco, Chile.
+**Lian Canio** y **Leandro Matamoros**
 
 Paquete de réplica de un estudio observacional sobre el uso de herramientas por agentes en ejecuciones públicas de GitHub Actions. Contiene los datos procesados de 25 repositorios, los scripts de extracción y análisis y los resultados que respaldan el paper.
 
